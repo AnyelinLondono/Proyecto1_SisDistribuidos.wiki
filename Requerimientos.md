@@ -1,6 +1,6 @@
 | Código | Descripción | Rol | Usuario Funcional |
 |------|-------|------|------|
-| RQ-1 | El usuario podrá enviar un correo electrónico desde la consola ingresando los datos requeridos (destinatario, asunto, mensaje y archivo adjunto). | Usuario | |
+| RQ-1 | El usuario podrá enviar un correo electrónico desde la web ingresando los datos requeridos (destinatario, asunto, mensaje y archivo adjunto). | Usuario | |
 | RQ-2 | La aplicación solicitará el correo electrónico del destinatario y validara su formato antes de realizar el envío. | Sistema | |
 | RQ-3 | El usuario deberá ingresar un asunto dentro del contenido del correo. En caso de no diligenciarlo, la aplicación arrojará un mensaje, indicando que el asunto es obligatorio. | Usuario | |
 | RQ-4 | La aplicación incluirá un apartado que permitirá al usuario ingresar el cuerpo del mensaje. En caso de no diligenciarlo, la aplicación arrojará un mensaje, indicando que el cuerpo del correo es obligatorio. | Sistema | |
