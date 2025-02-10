@@ -1,7 +1,3 @@
-| # Grupo | Participantes | 
-|------|-------|
-| |Leni Santiago Prieto|
-| |Anyelin Gisell Londoño|
 ## Proyecto 1 (EmailSender) - Sistemas Distribuidos - Universidad Central
 
 | **Integrantes** | **Correo** | **Rol** |
