@@ -1,1 +1,1 @@
-![](https://i.postimg.cc/SRSmPSG6/DIAG-CLASES.png)
+![](http://www.plantuml.com/plantuml/png/XT71JiCm30RWUvx2ocaxRBp0LAqhc-20c4Z4lKei2AHnvAOJ4kBTIIeER6krtkp-jh-gspwrd8REYq0MGHwOGi9WOV4wuFgZNqhu5f0VGrsaW261h6DSdmQKb_rzrpglyZ3ovFi7hO_GU5UAHVtbgByxO3BlK1yVbrByY3_3hZMV8q55Tk4DTaIfE2RlDTdBv3soXCtcPQzqMLTLCpW-EJCZlzVF_n3gAMDB7ddYzBZ84aEEDiICD8xU-4HOhQfhjhZgbDob-BmiYNEZs6AmvJ_-0W00)
